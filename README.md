@@ -130,7 +130,6 @@ cursor (empty ones included, wrap-around). Swipe up is the overview:
 live preview cards, type-to-search, drag to reorder. Swipe down or Esc
 closes it. The parking workspace never appears as a card.
 
-![Keybinding cheatsheet on this machine](docs/screenshots/cheatsheet.jpg)
 
 `Option-K` opens the cheatsheet from
 [`docs/omacosy-键位设置.html`](docs/omacosy-键位设置.html). Type to
